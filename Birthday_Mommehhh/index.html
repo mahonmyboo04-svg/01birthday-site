@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HAPPY BIRTHDAY!!!</title>
+
+<!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+
+<style>
+
+/* Background */
+body {
+    margin: 0;
+    padding: 0;
+    text-align: center;
+    background-image: url("background.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    overflow: hidden;
+}
+
+/* Birthday Heading */
+h1 {
+    font-family: 'Pacifico', cursive;
+    font-size: 60px;
+    color: #FF5F1F;
+    margin-top: 50px;
+    text-shadow: 2px 2px 8px white;
+}
+
+/* Mommehh Image */
+img.cake {
+    width: 300px;
+    margin-top: 20px;
+    border-radius: 15px;
+    box-shadow: 0 0 20px white;
+}
+
+/* Message */
+h3 {
+    font-family: 'Pacifico', cursive;
+    font-size: 33px;
+    color: #222021;
+    margin-top: 15px;
+    text-shadow: 2px 2px 8px white;
+}
+
+/* Balloon Animation */
+.balloon {
+    position: absolute;
+    bottom: -190px;
+    animation: rise 4s ease-in forwards;
+}
+
+@keyframes rise {
+    0% { transform: translateY(0); }
+    100% { transform: translateY(-110vh); }
+}
+
+/* GIF Corners */
+.corner-left {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 120px;
+}
+
+.corner-right {
+    position: fixed;
+    bottom: 0;
+    right: 0;
+    width: 120px;
+}
+
+</style>
+</head>
+
+<body>
+
+<h1>Happy Birthday Mommehhh!! 🎉🎂</h1>
+
+<img src= "cake.jpg" class="cake">
+
+<h3>Love you po!!</h3>
+
+<!-- Background Music -->
+<audio id="bgmusic" autoplay loop muted>
+    <source src="music.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+window.addEventListener("click", function () {
+    const music = document.getElementById("bgmusic");
+    music.muted = false;
+    music.play();
+}, { once: true });
+</script>
+
+
+<!-- Balloons -->
+<img src="balloon.png" class="balloon" style="left:15%; width:160px; height:180px; animation-delay:1.6s;">
+<img src="balloon.png" class="balloon" style="left:25%; width:170px; height:180px; animation-delay:2.9s;">
+<img src="balloon.png" class="balloon" style="left:40%; width:180px; height:200px; animation-delay:1.9s;">
+<img src="balloon.png" class="balloon" style="left:50%; width:170px; height:180px; animation-delay:3.1s;">
+<img src="balloon.png" class="balloon" style="left:60%; width:210px; height:210px; animation-delay:2.1s;">
+<img src="balloon.png" class="balloon" style="left:70%; width:200px; height:210px; animation-delay:2.7s;">
+<img src="balloon.png" class="balloon" style="left:80%; width:160px; height:160px; animation-delay:1.9s;">
+<img src="balloon.png" class="balloon" style="left:35%; width:170px; height:180px; animation-delay:6.1s;">
+<img src="balloon.png" class="balloon" style="left:10%; width:210px; height:210px; animation-delay:5.1s;">
+<img src="balloon.png" class="balloon" style="left:75%; width:200px; height:210px; animation-delay:4.7s;">
+<img src="balloon.png" class="balloon" style="left:55%; width:160px; height:160px; animation-delay:5.9s;">
+
+<!-- Corner GIFs -->
+<img src="left.gif" class="corner-left">
+<img src="right.gif" class="corner-right">
+
+</body>
+</html>
